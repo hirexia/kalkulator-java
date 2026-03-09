@@ -1,2 +1,1 @@
-Berbekal notepad dan CMD, untuk tugas minggu pertama PBO.
-YT : https://www.youtube.com/watch?v=xUjCMp5GvzE
+Berbekal notepad dan CMD, untuk tugas minggu pertama PBO. https://www.youtube.com/watch?v=xUjCMp5GvzE Actually preferring the previous iteration, but assignment needs it to match the video, so, works enough as reference I suppose https://github.com/hirexia/kalkulator-java/tree/hirexia-patch-1
