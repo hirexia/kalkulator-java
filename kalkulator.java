@@ -1,47 +1,35 @@
-class kalkulator {
+//Risky Luthfan Maladzi A11.2022.14734
+//9mar26 - 14:14 GMT+7
+
+class matematika{
 	public static void main(String[] arg){
-	
-	operasi hitung = new operasi();
-	int x = 10;
-	int y = 3;
-	
-	hitung.penjumlahan(x,y);
+		kalkulator hitung = new kalkulator();
 
-	hitung.pengurangan(x,y);
-
-	hitung.perkalian(x,y);
-
-	hitung.pembagian(x,y);
-
+		hitung.penjumlahan(10,5);
+		hitung.pengurangan(10,5);
+		hitung.perkalian(10,5);
+		hitung.pembagian(0,9);
 	}
 }
 
-class operasi {
+class kalkulator{
 	void penjumlahan(int a, int b){
 		int c=a+b;
-		System.out.println("  " + a + " + " + b + " = " + c);
+		System.out.println(" "+ a+ " + " +b +" = " +c);
 	}
 
 	void pengurangan(int a, int b){
 		int c=a-b;
-		System.out.println("  " + a + " - " + b + " = " + c);
+		System.out.println(" "+ a+ " - " +b +" = " +c);
 	}
 
 	void perkalian(int a, int b){
 		int c=a*b;
-		System.out.println("  " + a + " x " + b + " = " + c);
+		System.out.println(" "+ a+ " x " +b +" = " +c);
 	}
 
-	void pembagian(int a, int b){
-		if(b==0||a==0){
-			System.out.println("  -- PEMBAGIAN TIDAK BISA MEMAKAI ANGKA 0");
-		} else {
-			double c=a;
-			double d=b;
-			double e=c/d;
-			System.out.println("  " + a + " / " + b + " = " + e);
-		}
+	void pembagian(double a, double b){
+		double c=a/b;
+		System.out.println(" "+ a+ " / " +b +" = " +c);
 	}
-	
 }
-
