@@ -5,42 +5,43 @@ class kalkulator {
 	int x = 10;
 	int y = 3;
 	
-	System.out.println("  " + x + " + " + y + " = " + hitung.penjumlahan(x,y));
+	hitung.penjumlahan(x,y);
 
-	System.out.println("  " + x + " - " + y + " = " + hitung.pengurangan(x,y));
+	hitung.pengurangan(x,y);
 
-	System.out.println("  " + x + " x " + y + " = " + hitung.perkalian(x,y));
+	hitung.perkalian(x,y);
 
-	System.out.println("  " + x + " / " + y + " = " + hitung.pembagian(x,y));
+	hitung.pembagian(x,y);
 
 	}
 }
 
 class operasi {
-	int penjumlahan(int a, int b){
+	void penjumlahan(int a, int b){
 		int c=a+b;
-		return c;
+		System.out.println("  " + a + " + " + b + " = " + c);
 	}
 
-	int pengurangan(int a, int b){
+	void pengurangan(int a, int b){
 		int c=a-b;
-		return c;
+		System.out.println("  " + a + " - " + b + " = " + c);
 	}
 
-	int perkalian(int a, int b){
+	void perkalian(int a, int b){
 		int c=a*b;
-		return c;
+		System.out.println("  " + a + " x " + b + " = " + c);
 	}
 
-	double pembagian(int a, int b){
-		if(b==0){
-			return 0;
+	void pembagian(int a, int b){
+		if(b==0||a==0){
+			System.out.println("  -- PEMBAGIAN TIDAK BISA MEMAKAI ANGKA 0");
 		} else {
 			double c=a;
 			double d=b;
 			double e=c/d;
-			return e;
+			System.out.println("  " + a + " / " + b + " = " + e);
 		}
 	}
 	
 }
+
